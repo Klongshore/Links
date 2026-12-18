@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klongshore's projects</title>
+<meta name="description" content="Links to the web pages of Klongshore's GitHub projects: browser games, tools and apps.">
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --card: #ffffff;
+    --text: #1c1f2a;
+    --muted: #5b6275;
+    --line: #e2e5ee;
+    --accent: #2f5fd0;
+    --accent-soft: #e8eefc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12141b;
+      --card: #1b1e28;
+      --text: #e9ebf2;
+      --muted: #a2a8b9;
+      --line: #2c3040;
+      --accent: #8fb0ff;
+      --accent-soft: #232b42;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  header, main, footer { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+  header { padding-top: 40px; padding-bottom: 8px; }
+  h1 { margin: 0 0 6px; font-size: 2rem; }
+  header p { margin: 0; color: var(--muted); }
+  h2 { margin: 36px 0 4px; font-size: 1.3rem; }
+  .section-note { margin: 0 0 14px; color: var(--muted); font-size: 0.95rem; }
+  .grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 14px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+  }
+  .card h3 { margin: 0; font-size: 1.1rem; }
+  .card h3 a { color: inherit; text-decoration: none; }
+  .card h3 a:hover, .card h3 a:focus { color: var(--accent); text-decoration: underline; }
+  .repo { margin: 2px 0 8px; color: var(--muted); font-size: 0.85rem; }
+  .desc { margin: 0 0 14px; flex: 1; }
+  .links { display: flex; gap: 10px; flex-wrap: wrap; }
+  .links a {
+    font-size: 0.9rem;
+    text-decoration: none;
+    padding: 5px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    color: var(--accent);
+  }
+  .links a.primary { background: var(--accent-soft); border-color: transparent; font-weight: 600; }
+  .links a:hover, .links a:focus { text-decoration: underline; }
+  footer { padding-top: 36px; padding-bottom: 40px; color: var(--muted); font-size: 0.85rem; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Klongshore's projects</h1>
+  <p>Games, tools and apps from my GitHub repos. Most run right in your browser.</p>
+</header>
+
+<main>
+  <h2>Browser games</h2>
+  <p class="section-note">Each one opens in your browser, with nothing to install.</p>
+  <ul class="grid">
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Yars-Revenge/">Bramblewing</a></h3>
+      <p class="repo">Yars-Revenge repo</p>
+      <p class="desc">A dragonfly nibbles through a thorny bramble hedge to bring down the glaring mushroom hiding inside.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Yars-Revenge/">Play Bramblewing</a><a href="https://github.com/Klongshore/Yars-Revenge">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Mail-Order-Monsters/">Cogwild: Clockwork Creature Arena</a></h3>
+      <p class="repo">Mail-Order-Monsters repo</p>
+      <p class="desc">Order wind-up creatures from a parts catalogue, kit them out, and send them into top-down arena fights.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Mail-Order-Monsters/">Play Cogwild</a><a href="https://github.com/Klongshore/Mail-Order-Monsters">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/ScorchedEarth-from-Duet/">Crumblecrag</a></h3>
+      <p class="repo">ScorchedEarth-from-Duet repo</p>
+      <p class="desc">Beetles with mortars on their backs lob shells across hills that crumble and collapse. Two to six players.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/ScorchedEarth-from-Duet/">Play Crumblecrag</a><a href="https://github.com/Klongshore/ScorchedEarth-from-Duet">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Archon/">Ember &amp; Rime</a></h3>
+      <p class="repo">Archon repo</p>
+      <p class="desc">Fire and ice armies on a shifting board, where landing on an enemy starts a real-time arena duel for the square.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Archon/">Play Ember &amp; Rime</a><a href="https://github.com/Klongshore/Archon">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Battle-chess/">Emberfrost: Court of Beasts</a></h3>
+      <p class="repo">Battle-chess repo</p>
+      <p class="desc">Animated chess between two courts of beasts, where every capture plays out as a short battle.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Battle-chess/">Play Emberfrost</a><a href="https://github.com/Klongshore/Battle-chess">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Tempest/">Geode Warden</a></h3>
+      <p class="repo">Tempest repo</p>
+      <p class="desc">Glide around the rim of glowing crystal caves and fire down the lanes at creatures climbing up from the core.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Tempest/">Play Geode Warden</a><a href="https://github.com/Klongshore/Tempest">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Gyruss/">Glimmerdeep</a></h3>
+      <p class="repo">Gyruss repo</p>
+      <p class="desc">A little lantern fish circles a deep-sea pit, firing pulses of light at creatures spiraling up from the dark.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Gyruss/">Play Glimmerdeep</a><a href="https://github.com/Klongshore/Gyruss">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Galaga/">Lanternfall</a></h3>
+      <p class="repo">Galaga repo</p>
+      <p class="desc">Fly a paper lantern across the night sky and shoot down swarms of moths that dive to put your light out.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Galaga/">Play Lanternfall</a><a href="https://github.com/Klongshore/Galaga">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Q-bert/">Mossmantle</a></h3>
+      <p class="repo">Q-bert repo</p>
+      <p class="desc">Hop a moss sprite from block to block on an old stone temple until every block turns green.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Q-bert/">Play Mossmantle</a><a href="https://github.com/Klongshore/Q-bert">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Gorf/">Prism Warden</a></h3>
+      <p class="repo">Gorf repo</p>
+      <p class="desc">A space shooter of five different missions against the Glass Choir, a crystal hive that gets tougher each time around.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Gorf/">Play Prism Warden</a><a href="https://github.com/Klongshore/Gorf">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Centipede-from-Duet/">Reefwinder</a></h3>
+      <p class="repo">Centipede-from-Duet repo</p>
+      <p class="desc">Blast apart the Lantern Eel as it winds down through a glowing coral reef toward your diving bell.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Centipede-from-Duet/">Play Reefwinder</a><a href="https://github.com/Klongshore/Centipede-from-Duet">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Galaxian/">Scarecrow Stand</a></h3>
+      <p class="repo">Galaxian repo</p>
+      <p class="desc">A scarecrow on a hay cart throws acorns at a flock of crows, rooks and ravens over the cornfield at dusk.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Galaxian/">Play Scarecrow Stand</a><a href="https://github.com/Klongshore/Galaxian">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Scorched-Earth/">Scorched Earth</a></h3>
+      <p class="repo">Scorched-Earth repo</p>
+      <p class="desc">Turn-based tank artillery for 2 to 10 players, people or computer, across rolling hills that blow apart.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Scorched-Earth/">Play Scorched Earth</a><a href="https://github.com/Klongshore/Scorched-Earth">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Breakout-from-duet/">Shatterline</a></h3>
+      <p class="repo">Breakout-from-duet repo</p>
+      <p class="desc">A paddle-and-ball brick breaker.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Breakout-from-duet/">Play Shatterline</a><a href="https://github.com/Klongshore/Breakout-from-duet">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Marble-Madness/">Sugarslope</a></h3>
+      <p class="repo">Marble-Madness repo</p>
+      <p class="desc">Roll a gumball down six isometric candy courses and reach each finish line before the clock runs out.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Marble-Madness/">Play Sugarslope</a><a href="https://github.com/Klongshore/Marble-Madness">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Pinball-Construction-Set/">Tinkertilt</a></h3>
+      <p class="repo">Pinball-Construction-Set repo</p>
+      <p class="desc">Build your own pinball tables from rails, bumpers and kickers, then play them for a high score.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Pinball-Construction-Set/">Play Tinkertilt</a><a href="https://github.com/Klongshore/Pinball-Construction-Set">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/LightBluePrint/">Tumblewright</a></h3>
+      <p class="repo">LightBluePrint repo</p>
+      <p class="desc">Build a contraption of slants, belts, springs and funnels on a workshop pegboard to get a marble into the basket.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/LightBluePrint/">Play Tumblewright</a><a href="https://github.com/Klongshore/LightBluePrint">Code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Incredible-Machine/">Whirligig Works</a></h3>
+      <p class="repo">Incredible-Machine repo</p>
+      <p class="desc">Ball-drop contraption puzzles: place the parts, press Start, and watch your machine go.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Incredible-Machine/">Play Whirligig Works</a><a href="https://github.com/Klongshore/Incredible-Machine">Code</a></p>
+    </li>
+  </ul>
+
+  <h2>Web tools</h2>
+  <ul class="grid">
+    <li class="card">
+      <h3><a href="https://klongshore.github.io/Wind-map/">Wind Map</a></h3>
+      <p class="repo">Wind-map repo</p>
+      <p class="desc">An animated map of the current surface winds anywhere in the world, built from NOAA forecast data.</p>
+      <p class="links"><a class="primary" href="https://klongshore.github.io/Wind-map/">Open Wind Map</a><a href="https://github.com/Klongshore/Wind-map">Code</a></p>
+    </li>
+  </ul>
+
+  <h2>Other projects</h2>
+  <p class="section-note">These don't have a web page, so the links go to their code on GitHub.</p>
+  <ul class="grid">
+    <li class="card">
+      <h3><a href="https://github.com/Klongshore/File-listorama">File-listorama</a></h3>
+      <p class="repo">File-listorama repo</p>
+      <p class="desc">An Android app for browsing, copying, moving and deleting the files and folders on your device. In progress.</p>
+      <p class="links"><a class="primary" href="https://github.com/Klongshore/File-listorama">See the File-listorama code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://github.com/Klongshore/Meijer_Coupon-O-Rama">Meijer Coupon-O-Rama</a></h3>
+      <p class="repo">Meijer_Coupon-O-Rama repo</p>
+      <p class="desc">A C# command-line app that clips chosen Meijer digital coupons to your mPerks account.</p>
+      <p class="links"><a class="primary" href="https://github.com/Klongshore/Meijer_Coupon-O-Rama">See the Coupon-O-Rama code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://github.com/Klongshore/spaceinvader">Nebula Siege</a></h3>
+      <p class="repo">spaceinvader repo</p>
+      <p class="desc">A browser space shooter whose title screen shows a different silly name each time.</p>
+      <p class="links"><a class="primary" href="https://github.com/Klongshore/spaceinvader">See the Nebula Siege code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://github.com/Klongshore/TreeSize-Rewrite-from-Code">SpaceTree</a></h3>
+      <p class="repo">TreeSize-Rewrite-from-Code repo</p>
+      <p class="desc">A Windows desktop app that shows where a drive's space goes, as a tree of folders ranked by size.</p>
+      <p class="links"><a class="primary" href="https://github.com/Klongshore/TreeSize-Rewrite-from-Code">See the SpaceTree code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://github.com/Klongshore/TreeSize-Rewrite-from-Project">WhatsEatingMyDrive</a></h3>
+      <p class="repo">TreeSize-Rewrite-from-Project repo</p>
+      <p class="desc">An app that lists a drive's files and folders by size, so you can see what's taking up space. Early days.</p>
+      <p class="links"><a class="primary" href="https://github.com/Klongshore/TreeSize-Rewrite-from-Project">See the WhatsEatingMyDrive code</a></p>
+    </li>
+    <li class="card">
+      <h3><a href="https://github.com/Klongshore/datasciencecoursera">datasciencecoursera</a></h3>
+      <p class="repo">datasciencecoursera repo</p>
+      <p class="desc">My repo from the Coursera data science course.</p>
+      <p class="links"><a class="primary" href="https://github.com/Klongshore/datasciencecoursera">See the course repo</a></p>
+    </li>
+  </ul>
+</main>
+
+<footer>
+  <p>All my repos are on <a href="https://github.com/Klongshore">GitHub</a>.</p>
+</footer>
+</body>
+</html>
